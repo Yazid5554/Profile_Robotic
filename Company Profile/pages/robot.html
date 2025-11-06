@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robot EV3 Mindstorms - Program Robotika DC Robotic School</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+     <!-- Favicon -->
+     <link rel="icon" type="image/png" href="../assets/images/logo/logo.png" />
+     <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/logo/logo.png" />
+     <link rel="stylesheet" href="../assets/css/robot.css">
+</head> 
+<body>
+    <!-- Floating Robot Decorations -->
+    <div class="floating-robots">
+        <i class="fas fa-robot floating-robot"></i>
+        <i class="fas fa-microchip floating-robot"></i>
+        <i class="fas fa-brain floating-robot"></i>
+        <i class="fas fa-network-wired floating-robot"></i>
+        <i class="fas fa-robot floating-robot"></i>
+        <i class="fas fa-microchip floating-robot"></i>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-robot"></i>
+                DC Robotic
+            </a>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link nav-link-with-dropdown">Robotica <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <a href="mozaik.html">Mozaik</a>
+                        <a href="wedo.html">WeDo</a>
+                        <a href="basic-mechanic.html">Basic Mechanic</a>
+                        <a href="robot.html">Robot</a>
+                    </div>
+                    <div class="mobile-dropdown">
+                        <a href="mozaik.html">Mozaik</a>
+                        <a href="wedo.html">WeDo</a>
+                        <a href="basic-mechanic.html">Basic Mechanic</a>
+                        <a href="robot.html" class="active-sub">Robot</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link nav-link-with-dropdown">Coding <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <a href="arduino.html">Arduino</a>
+                        <a href="scratch.html">Scratch</a>
+                    </div>
+                    <div class="mobile-dropdown">
+                        <a href="arduino.html">Arduino</a>
+                        <a href="scratch.html">Scratch</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="gallery.html" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pricing.html" class="nav-link">Daftar Harga</a>
+                </li>
+                <li class="nav-item">
+                    <a href="kontak.html" class="nav-link">Kontak & Lokasi</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero hero-bg">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-trophy"></i> Level: Advanced (10+ tahun)
+            </div>
+            <h1 style="margin-top: -20px;">Robot EV3 Mindstorms</h1>
+            <p style="margin-top: -20px;">Robotika Tingkat Lanjut dengan LEGO Mindstorms EV3</p>
+            
+            <!-- Robot Showcase Animation -->
+            <div class="robot-showcase">
+                <div class="showcase-item"><i class="fas fa-robot"></i></div>
+                <div class="showcase-item"><i class="fas fa-brain"></i></div>
+                <div class="showcase-item"><i class="fas fa-microchip"></i></div>
+                <div class="showcase-item"><i class="fas fa-network-wired"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="section">
+        <div class="content-grid">
+            <div class="content-block scroll-reveal-left">
+                <h3><i class="fas fa-question-circle"></i> Apa itu Robot EV3 Mindstorms?</h3>
+                
+                <div class="robot-visual">
+                    <div class="mini-icon"><i class="fas fa-robot"></i></div>
+                    <div class="mini-icon"><i class="fas fa-brain"></i></div>
+                    <div class="mini-icon"><i class="fas fa-microchip"></i></div>
+                    <div class="mini-icon"><i class="fas fa-network-wired"></i></div>
+                </div>
+                
+                <p>
+                    <strong>LEGO Mindstorms EV3</strong> adalah platform robotika pendidikan tingkat lanjut yang dirancang untuk siswa usia 11 tahun ke atas. EV3 (Evolution 3) merupakan generasi ketiga dari seri Mindstorms yang menggabungkan konstruksi LEGO Technic dengan teknologi komputer canggih.
+                </p>
+                <p>
+                    Program ini mengajarkan konsep robotika profesional dengan menggunakan programmable brick (EV3 Intelligent Brick) yang berfungsi sebagai otak robot. Siswa belajar membangun robot kompleks yang dapat berpikir, bergerak, berbicara, dan berinteraksi dengan lingkungan menggunakan berbagai sensor dan motor yang presisi.
+                </p>
+                <p>
+                    EV3 digunakan dalam kompetisi robotika internasional seperti World Robot Olympiad (WRO) dan FIRST LEGO League, menjadikannya standar industri untuk pembelajaran robotika di tingkat menengah hingga mahir.
+                </p>
+            </div>
+
+            <div class="content-block scroll-reveal-right">
+                <h3><i class="fas fa-tools"></i> Tools yang Dipakai</h3>
+                <ul class="list">
+                    <li><i class="fas fa-microchip"></i> EV3 Intelligent Brick (Programmable Brick dengan prosesor ARM9)</li>
+                    <li><i class="fas fa-cog"></i> 3 Interactive Servo Motors (Large & Medium Motors)</li>
+                    <li><i class="fas fa-eye"></i> Touch Sensor, Color Sensor, Ultrasonic Sensor, Gyro Sensor</li>
+                    <li><i class="fas fa-cubes"></i> 550+ LEGO Technic Elements</li>
+                    <li><i class="fas fa-network-wired"></i> Kabel koneksi sensor & motor</li>
+                    <li><i class="fas fa-battery-full"></i> Rechargeable Battery Pack</li>
+                    <li><i class="fas fa-laptop-code"></i> EV3 Software atau EV3 Classroom App</li>
+                </ul>
+                
+                <div class="robot-visual">
+                    <div class="mini-icon"><i class="fas fa-wrench"></i></div>
+                    <div class="mini-icon"><i class="fas fa-plug"></i></div>
+                    <div class="mini-icon"><i class="fas fa-bolt"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Robot Animation Section -->
+        <div class="robot-animation scroll-reveal">
+            <i class="fas fa-robot robot-icon"></i>
+            <i class="fas fa-brain robot-icon"></i>
+            <i class="fas fa-microchip robot-icon"></i>
+        </div>
+
+        <div class="content-block scroll-reveal">
+            <h3><i class="fas fa-graduation-cap"></i> Materi yang Dipelajari</h3>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h3>Konstruksi Robot Advanced</h3>
+                    <p>Membangun robot kompleks dengan sistem gear reduction, differential drive, steering mechanism, dan struktur modular yang dapat disesuaikan untuk berbagai misi.</p>
+                    <div class="robot-visual">
+                        <div class="mini-icon"><i class="fas fa-wrench"></i></div>
+                        <div class="mini-icon"><i class="fas fa-cog"></i></div>
+                        <div class="mini-icon"><i class="fas fa-hammer"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Pemrograman Block-Based</h3>
+                    <p>Coding dengan EV3 Software menggunakan blok visual yang powerful, termasuk loop, switch, data operations, variables, math operations, dan logic gates.</p>
+                    <div class="robot-visual">
+                        <div class="mini-icon"><i class="fas fa-laptop-code"></i></div>
+                        <div class="mini-icon"><i class="fas fa-project-diagram"></i></div>
+                        <div class="mini-icon"><i class="fas fa-sitemap"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Sensor Integration</h3>
+                    <p>Menggunakan touch sensor (deteksi sentuhan), color sensor (warna & cahaya), ultrasonic sensor (jarak), dan gyro sensor (kemiringan & rotasi) untuk autonomous navigation.</p>
+                    <div class="robot-visual">
+                        <div class="mini-icon"><i class="fas fa-broadcast-tower"></i></div>
+                        <div class="mini-icon"><i class="fas fa-satellite-dish"></i></div>
+                        <div class="mini-icon"><i class="fas fa-compass"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3>Line Following & Navigation</h3>
+                    <p>Teknik advanced seperti PID control untuk line following, wall following, maze solving, dan autonomous pathfinding menggunakan sensor dan algoritma.</p>
+                    <div class="robot-visual">
+                        <div class="mini-icon"><i class="fas fa-map-marked-alt"></i></div>
+                        <div class="mini-icon"><i class="fas fa-location-arrow"></i></div>
+                        <div class="mini-icon"><i class="fas fa-route"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Competition Preparation</h3>
+                    <p>Persiapan untuk kompetisi robotika seperti WRO, FLL, dan kompetisi lokal. Belajar strategy, teamwork, problem-solving, dan presentation skills.</p>
+                    <div class="robot-visual">
+                        <div class="mini-icon"><i class="fas fa-medal"></i></div>
+                        <div class="mini-icon"><i class="fas fa-users"></i></div>
+                        <div class="mini-icon"><i class="fas fa-flag-checkered"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI & Machine Learning Basics</h3>
+                    <p>Pengenalan konsep kecerdasan buatan, decision making, pattern recognition, dan behavior-based robotics untuk menciptakan robot yang "berpikir".</p>
+                    <div class="robot-visual">
+                        <div class="mini-icon"><i class="fas fa-robot"></i></div>
+                        <div class="mini-icon"><i class="fas fa-lightbulb"></i></div>
+                        <div class="mini-icon"><i class="fas fa-network-wired"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Program Software -->
+        <div class="content-block scroll-reveal" style="margin-top: 4rem;">
+            <h3 style="text-align: center; font-size: 2rem; margin-bottom: 2rem;">
+                <i class="fas fa-laptop-code"></i> Program yang Digunakan
+            </h3>
+
+            <div class="content-grid" style="margin-top: 2rem;">
+                <div class="content-block">
+                    <h3><i class="fas fa-desktop"></i> LEGO Mindstorms EV3 Software</h3>
+                    <ul class="list">
+                        <li><i class="fas fa-check-circle"></i> Platform visual programming berbasis LabVIEW</li>
+                        <li><i class="fas fa-check-circle"></i> Drag-and-drop programming blocks</li>
+                        <li><i class="fas fa-check-circle"></i> Real-time data logging dan debugging</li>
+                        <li><i class="fas fa-check-circle"></i> Library besar dengan sample programs</li>
+                        <li><i class="fas fa-check-circle"></i> Support untuk Windows & macOS</li>
+                        <li><i class="fas fa-check-circle"></i> Wireless programming via Bluetooth/WiFi</li>
+                    </ul>
+                </div>
+
+                <div class="content-block">
+                    <h3><i class="fas fa-mobile-alt"></i> EV3 Classroom App</h3>
+                    <ul class="list">
+                        <li><i class="fas fa-star"></i> Versi modern berbasis Scratch</li>
+                        <li><i class="fas fa-star"></i> Cross-platform (Windows, macOS, iOS, Android, Chromebook)</li>
+                        <li><i class="fas fa-star"></i> Interface lebih user-friendly</li>
+                        <li><i class="fas fa-star"></i> Integrated tutorials dan challenges</li>
+                        <li><i class="fas fa-star"></i> Cloud-based project storage</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content-grid" style="margin-top: 2rem;">
+                <div class="content-block">
+                    <h3><i class="fab fa-python"></i> Python (Advanced)</h3>
+                    <ul class="list">
+                        <li><i class="fas fa-code"></i> Text-based programming dengan MicroPython</li>
+                        <li><i class="fas fa-code"></i> Kontrol penuh terhadap hardware EV3</li>
+                        <li><i class="fas fa-code"></i> Cocok untuk siswa yang ingin belajar coding profesional</li>
+                        <li><i class="fas fa-code"></i> Integration dengan library eksternal</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tools Grid Section -->
+        <div class="scroll-reveal" style="margin-top: 4rem;">
+            <h2>Komponen LEGO Mindstorms EV3</h2>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <div class="tool-content">
+                        <h4>EV3 Intelligent Brick</h4>
+                        <p>Otak robot dengan ARM9 processor, display LCD, speaker, dan 4 port input + 4 port output</p>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-icon" style="background: linear-gradient(135deg, #fbbf24, #f59e0b);">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <div class="tool-content">
+                        <h4>Interactive Servo Motors</h4>
+                        <p>Large motor & medium motor dengan encoder untuk kontrol rotasi presisi</p>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-icon" style="background: linear-gradient(135deg, #3b82f6, #2563eb);">
+                        <i class="fas fa-hand-pointer"></i>
+                    </div>
+                    <div class="tool-content">
+                        <h4>Touch Sensor</h4>
+                        <p>Sensor sentuh untuk deteksi tekanan, bump, dan interaksi fisik</p>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-icon" style="background: linear-gradient(135deg, #10b981, #059669);">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="tool-content">
+                        <h4>Color Sensor</h4>
+                        <p>Mendeteksi 8 warna berbeda dan intensitas cahaya ambient/reflected</p>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-icon" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed);">
+                        <i class="fas fa-broadcast-tower"></i>
+                    </div>
+                    <div class="tool-content">
+                        <h4>Ultrasonic Sensor</h4>
+                        <p>Mengukur jarak objek hingga 250cm menggunakan gelombang ultrasonik</p>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-icon" style="background: linear-gradient(135deg, #ec4899, #db2777);">
+                        <i class="fas fa-compass"></i>
+                    </div>
+                    <div class="tool-content">
+                        <h4>Gyro Sensor</h4>
+                        <p>Mendeteksi rotasi dan perubahan arah robot untuk navigasi presisi</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project Examples -->
+        <div class="content-block scroll-reveal" style="margin-top: 4rem;">
+            <h3 style="text-align: center; font-size: 2rem; margin-bottom: 2rem;">
+                <i class="fas fa-robot"></i> Contoh Proyek Robot EV3
+            </h3>
+            <p style="text-align: center; color: #666; margin-bottom: 3rem;">
+                Berbagai robot canggih yang dapat dibangun dengan LEGO Mindstorms EV3
+            </p>
+
+            <div class="tools-grid">
+                <div class="tool-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/Robot/pupy.jpeg" alt="Motor cyle" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+                    <div class="tool-content">
+                        <h4>Autonomous Vehicle</h4>
+                        <p>Mobil robot yang dapat mengemudi sendiri menggunakan sensor</p>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/Robot/Driving .jpeg" alt="Motor cyle" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+                    <div class="tool-content">
+                        <h4>Robotic Arm & Gripper</h4>
+                        <p>Lengan robot untuk mengangkat dan memindahkan objek</p>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/Robot/Gyro.jpeg" alt="Motor cyle" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+                    <div class="tool-content">
+                        <h4>Walking Robot</h4>
+                        <p>Robot berkaki yang dapat berjalan seperti hewan atau humanoid</p>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/Robot/line.webp" alt="Motor cyle" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+                    <div class="tool-content">
+                        <h4>Maze Solver</h4>
+                        <p>Robot yang dapat menyelesaikan labirin secara otomatis</p>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                    <<div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/Robot/snake.webp" alt="Motor cyle" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+                    <div class="tool-content">
+                        <h4>Ball Launcher</h4>
+                        <p>Mesin peluncur bola dengan kontrol kecepatan dan sudut</p>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/Robot/robot.jpg" alt="Motor cyle" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+                    <div class="tool-content">
+                        <h4>Game Playing Robot</h4>
+                        <p>Robot yang bisa bermain catur, tic-tac-toe, atau game lainnya</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-robot"></i> DC Robotic School</h3>
+                <p>Institusi pendidikan teknologi terdepan yang mengajarkan robotika dan coding dengan pendekatan inovatif dan menyenangkan.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/dc_robotic_school" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/628129743289?text=Halo%20DC%20Robotic%20School,%20saya%20tertarik%20untuk%20mengetahui%20lebih%20lanjut%20tentang%20program%20kursus%20robotika" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-graduation-cap"></i> Program Kami</h3>
+                <p><a href="mozaik.html">Mozaik</a></p>
+                <p><a href="wedo.html">WeDo</a></p>
+                <p><a href="basic-mechanic.html">Basic Mechanic</a></p>
+                <p><a href="robot.html">Robot</a></p>
+                <p><a href="arduino.html">Arduino</a></p>
+                <p><a href="scratch.html">Scratch</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-info-circle"></i> Informasi</h3>
+                <p><a href="gallery.html">Gallery</a></p>
+                <p><a href="pricing.html">Daftar Harga</a></p>
+                <p><a href="kontak.html">Kontak & Lokasi</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-map-marker-alt"></i> Kontak & Lokasi</h3>
+                <p><i class="fas fa-envelope"></i> info@dcrobotic.sch.id</p>
+                <p><i class="fas fa-phone"></i> +62 812-9743-289</p>
+                <p><i class="fas fa-map-marker-alt"></i> Cikarang Utara, Bekasi</p>
+                <p><i class="fas fa-clock"></i> Senin - Sabtu, 08:00 - 17:00</p>
+                <div class="footer-map" style="position: relative;">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.875974703297!2d107.17713289999999!3d-6.280031699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6985f4e3298a69%3A0xa630106e896ad37e!2sDC%20Robotic%20School!5e0!3m2!1sid!2sid!4v1760963869856!5m2!1sid!2sid" 
+                        width="100%" 
+                        height="200" 
+                        style="border:0; border-radius: 8px; margin-top: 1rem;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Lokasi DC Robotic School">
+                    </iframe>
+                    <a href="https://maps.app.goo.gl/djTmFpx8j2LE4FjD9" 
+                       target="_blank" 
+                       style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: block; cursor: pointer;">
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 DC Robotic School. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/robot.js"></script>
+</body>
+</html>

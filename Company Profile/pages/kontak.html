@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak & Lokasi - DC Robotic School</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+     <!-- Favicon -->
+     <link rel="icon" type="image/png" href="../assets/images/logo/logo.png" />
+     <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/logo/logo.png" />
+     <link rel="stylesheet" href="../assets/css/kontak.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-robot"></i>
+                DC Robotic
+            </a>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link nav-link-with-dropdown">Robotica <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <a href="mozaik.html">Mozaik</a>
+                        <a href="wedo.html">WeDo</a>
+                        <a href="basic-mechanic.html">Basic Mechanic</a>
+                        <a href="robot.html">Robot</a>
+                    </div>
+                    <div class="mobile-dropdown">
+                        <a href="mozaik.html">Mozaik</a>
+                        <a href="wedo.html">WeDo</a>
+                        <a href="basic-mechanic.html">Basic Mechanic</a>
+                        <a href="robot.html">Robot</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link nav-link-with-dropdown">Coding <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <a href="arduino.html">Arduino</a>
+                        <a href="scratch.html">Scratch</a>
+                    </div>
+                    <div class="mobile-dropdown">
+                        <a href="arduino.html">Arduino</a>
+                        <a href="scratch.html">Scratch</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="gallery.html" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pricing.html" class="nav-link">Daftar Harga</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link active">Kontak & Lokasi</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1><i class="fas fa-envelope"></i> Kontak & Lokasi</h1>
+            <p>Hubungi kami untuk informasi lebih lanjut</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <!-- Left Side - Contact Info & Map -->
+        <div class="contact-info-wrapper">
+            <!-- Contact Info Card -->
+            <div class="contact-info-card">
+                <h2><i class="fas fa-address-book"></i> Kontak Kami</h2>
+                
+                <div class="contact-item" onclick="window.location.href='mailto:info@dcrobotic.sch.id'">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Email</h3>
+                        <p>info@dcrobotic.sch.id</p>
+                    </div>
+                </div>
+
+                <div class="contact-item" onclick="window.location.href='tel:+6281234567890'">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Telepon</h3>
+                        <p>+62 812 3456 7890</p>
+                    </div>
+                </div>
+
+                <div class="contact-item" onclick="window.open('https://maps.app.goo.gl/djTmFpx8j2LE4FjD9')">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Alamat</h3>
+                        <p>Ruko Trace, Jl. Dr. Cipto Mangunkusumo No.B18 no 6, Simpangan, Cikarang Utara, Bekasi Regency, West Java 17530</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Jam Operasional</h3>
+                        <p>Senin - Sabtu: 08:00 - 17:00 WIB</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map Container -->
+            <div class="map-container">
+                <h2><i class="fas fa-map-marked-alt"></i> Lokasi Kami</h2>
+                <div class="map-wrapper">
+                    <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.875974703297!2d107.17713289999999!3d-6.280031699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6985f4e3298a69%3A0xa630106e896ad37e!2sDC%20Robotic%20School!5e0!3m2!1sid!2sid!4v1760963869856!5m2!1sid!2sid" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Lokasi DC Robotic School">
+                    </iframe>
+                    <a href="https://maps.app.goo.gl/djTmFpx8j2LE4FjD9" 
+                    target="_blank" 
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: block; cursor: pointer;">
+                 </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side - Contact Form -->
+        <div class="contact-form-wrapper">
+            <h2><i class="fas fa-paper-plane"></i> Kirim Pesan</h2>
+            
+            <div class="success-message" id="successMessage">
+                <i class="fas fa-check-circle"></i>
+                <span>Pesan berhasil dikirim! Anda akan dialihkan ke WhatsApp...</span>
+            </div>
+
+            <form id="contactForm" action="contact.html" method="POST">
+                <div class="form-group">
+                    <label for="name"><i class="fas fa-user"></i> Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="Masukkan nama lengkap">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email"><i class="fas fa-envelope"></i> Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="nama@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone"><i class="fas fa-phone"></i> Phone *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="08xxxxxxxxxx">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="subject"><i class="fas fa-tag"></i> Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Pilih Subject</option>
+                            <option value="Mozaik">Mozaik (4-5 tahun)</option>
+                            <option value="WeDo">WeDo (6-7 tahun)</option>
+                            <option value="Basic Mechanic">Basic Mechanic (8-9 tahun)</option>
+                            <option value="Robot">Robot (10+ tahun)</option>
+                            <option value="Arduino">Arduino (11-12+ tahun)</option>
+                            <option value="Scratch">Scratch (11-12+ tahun)</option>
+                            <option value="Informasi Umum">Informasi Umum</option>
+                            <option value="Lainnya">Lainnya</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="budget"><i class="fas fa-money-bill-wave"></i> Budget</label>
+                        <input type="text" id="budget" name="budget" readonly placeholder="Pilih subject terlebih dahulu" style="background: #f0f4f8; cursor: not-allowed;">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message"><i class="fas fa-comment-dots"></i> Message *</label>
+                    <textarea id="message" name="message" required placeholder="Tulis pesan Anda di sini..."></textarea>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        <span>Send Message</span>
+                    </button>
+                    <button type="reset" class="btn btn-secondary">
+                        <i class="fas fa-redo"></i>
+                        <span>Reset Form</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-robot"></i> DC Robotic School</h3>
+                <p>Institusi pendidikan teknologi terdepan yang mengajarkan robotika dan coding dengan pendekatan inovatif dan menyenangkan.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/dc_robotic_school" target="_blank" rel="noopener noreferrer" title="Follow us on Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/628129743289?text=Halo%20DC%20Robotic%20School,%20saya%20tertarik%20untuk%20mengetahui%20lebih%20lanjut%20tentang%20program%20kursus%20robotika" target="_blank" rel="noopener noreferrer" title="Contact us on WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-graduation-cap"></i> Program Kami</h3>
+                <p><a href="mozaik.html">Mozaik</a></p>
+                <p><a href="wedo.html">WeDo</a></p>
+                <p><a href="basic-mechanic.html">Basic Mechanic</a></p>
+                <p><a href="robot.html">Robot</a></p>
+                <p><a href="arduino.html">Arduino</a></p>
+                <p><a href="scratch.html">Scratch</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-info-circle"></i> Informasi</h3>
+                <p><a href="gallery.html">Gallery</a></p>
+                <p><a href="pricing.html">Daftar Harga</a></p>
+                <p><a href="contact.html">Kontak & Lokasi</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-map-marker-alt"></i> Kontak & Lokasi</h3>
+                <p><i class="fas fa-envelope"></i> info@dcrobotic.sch.id</p>
+                <p><i class="fas fa-phone"></i> +62 812-9743-289</p>
+                <p><i class="fas fa-map-marker-alt"></i> Cikarang Utara, Bekasi</p>
+                <p><i class="fas fa-clock"></i> Senin - Sabtu, 08:00 - 17:00</p>
+                
+                <div class="footer-map" style="position: relative;">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.875974703297!2d107.17713289999999!3d-6.280031699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6985f4e3298a69%3A0xa630106e896ad37e!2sDC%20Robotic%20School!5e0!3m2!1sid!2sid!4v1760963869856!5m2!1sid!2sid" 
+                        width="100%" 
+                        height="200" 
+                        style="border:0; border-radius: 8px; margin-top: 1rem;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Lokasi DC Robotic School">
+                    </iframe>
+                    <a href="https://maps.app.goo.gl/djTmFpx8j2LE4FjD9" 
+                       target="_blank" 
+                       style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: block; cursor: pointer;">
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 DC Robotic School. All rights reserved. | Designed with ❤️ for Future Innovators</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/kontak.js"></script>
+</body>
+</html>

@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Mechanic - Program Robotika DC Robotic School</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+     <!-- Favicon -->
+     <link rel="icon" type="image/png" href="../assets/images/logo/logo.png" />
+     <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/logo/logo.png" />
+     <link rel="stylesheet" href="../assets/css/basic-mechanic.css">
+</head>
+<body>
+    <!-- Floating Gear Decorations -->
+    <div class="floating-legos">
+        <div class="floating-lego gear"><i class="fas fa-cog"></i></div>
+        <div class="floating-lego"><i class="fas fa-bolt"></i></div>
+        <div class="floating-lego gear"><i class="fas fa-cog"></i></div>
+        <div class="floating-lego"><i class="fas fa-wrench"></i></div>
+        <div class="floating-lego gear"><i class="fas fa-cog"></i></div>
+        <div class="floating-lego"><i class="fas fa-bolt"></i></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-robot"></i>
+                DC Robotic
+            </a>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link nav-link-with-dropdown">Robotica <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <a href="mozaik.html">Mozaik</a>
+                        <a href="wedo.html">WeDo</a>
+                        <a href="basic-mechanic.html">Basic Mechanic</a>
+                        <a href="robot.html">Robot</a>
+                    </div>
+                    <div class="mobile-dropdown">
+                        <a href="mozaik.html">Mozaik</a>
+                        <a href="wedo.html">WeDo</a>
+                        <a href="basic-mechanic.html" class="active-sub">Basic Mechanic</a>
+                        <a href="robot.html">Robot</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link nav-link-with-dropdown">Coding <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <a href="arduino.html">Arduino</a>
+                        <a href="scratch.html">Scratch</a>
+                    </div>
+                    <div class="mobile-dropdown">
+                        <a href="arduino.html">Arduino</a>
+                        <a href="scratch.html">Scratch</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="gallery.html" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pricing.html" class="nav-link">Daftar Harga</a>
+                </li>
+                <li class="nav-item">
+                    <a href="kontak.html" class="nav-link">Kontak & Lokasi</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero hero-bg">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-cogs"></i> Level: Mechanic (8-9 tahun)
+            </div>
+            <h1 class="hero-title">Basic Mechanic</h1>
+            <p>Belajar dasar mekanika dan konstruksi robotik</p>
+            
+            <!-- Mechanical Showcase Animation -->
+            <div class="lego-showcase">
+                <div class="mech-component showcase-brick color-gray mech-gear">
+                    <i class="fas fa-cog"></i>
+                </div>
+                <div class="mech-component showcase-brick color-silver mech-bolt">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <div class="mech-component showcase-brick color-orange mech-gear">
+                    <i class="fas fa-cog"></i>
+                </div>
+                <div class="mech-component showcase-brick color-blue mech-wrench">
+                    <i class="fas fa-wrench"></i>
+                </div>
+                <div class="mech-component showcase-brick color-yellow mech-gear">
+                    <i class="fas fa-cog"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="section">
+        <div class="content-grid">
+            <div class="content-block scroll-reveal-left">
+                <h3><i class="fas fa-question-circle"></i> Apa itu Basic Mechanic?</h3>
+                
+                <!-- Mechanical Visual Decoration -->
+                <div class="lego-visual">
+                    <div class="mech-component mini-brick color-gray mech-gear"><i class="fas fa-cog"></i></div>
+                    <div class="mech-component mini-brick color-silver mech-bolt"><i class="fas fa-bolt"></i></div>
+                    <div class="mech-component mini-brick color-orange mech-gear"><i class="fas fa-cog"></i></div>
+                    <div class="mech-component mini-brick color-blue mech-wrench"><i class="fas fa-wrench"></i></div>
+                    <div class="mech-component mini-brick color-yellow mech-gear"><i class="fas fa-cog"></i></div>
+                </div>
+                
+                <p>
+                    Basic Mechanic adalah program pembelajaran robotika level menengah untuk anak usia 7-9 tahun. Program ini memperkenalkan konsep dasar mekanika, konstruksi, dan prinsip-prinsip engineering melalui perakitan robot sederhana.
+                </p>
+                <p>
+                    Siswa akan belajar memahami cara kerja roda gigi (gear), sistem pulley, tuas (lever), dan komponen mekanik lainnya. Program ini menggunakan LEGO Technic dan komponen mekanik khusus untuk membangun struktur robot yang fungsional.
+                </p>
+            </div>
+
+            <div class="content-block scroll-reveal-right">
+                <h3><i class="fas fa-tools"></i> Tools yang Dipakai</h3>
+                <ul class="list">
+                    <li><i class="fas fa-cog"></i> LEGO Technic Building Set</li>
+                    <li><i class="fas fa-dharmachakra"></i> Gear & Pulley System</li>
+                    <li><i class="fas fa-bolt"></i> Motor dan Axles</li>
+                    <li><i class="fas fa-wrench"></i> Alat mekanik dasar</li>
+                    <li><i class="fas fa-cubes"></i> Structural beams & connectors</li>
+                    <li><i class="fas fa-book"></i> Manual konstruksi teknis</li>
+                </ul>
+                
+                <!-- Mechanical Building Animation -->
+                <div class="lego-visual">
+                    <div class="mech-component mini-brick color-gray mech-gear"><i class="fas fa-cog"></i></div>
+                    <div class="mech-component mini-brick color-orange mech-bolt"><i class="fas fa-bolt"></i></div>
+                    <div class="mech-component mini-brick color-silver mech-gear"><i class="fas fa-cog"></i></div>
+                    <div class="mech-component mini-brick color-blue mech-wrench"><i class="fas fa-wrench"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Building Animation Section -->
+        <div class="building-animation scroll-reveal">
+            <div class="mech-component building-brick color-gray mech-gear"><i class="fas fa-cog"></i></div>
+            <div class="mech-component building-brick color-silver mech-bolt"><i class="fas fa-bolt"></i></div>
+            <div class="mech-component building-brick color-orange mech-gear"><i class="fas fa-cog"></i></div>
+            <div class="mech-component building-brick color-blue mech-wrench"><i class="fas fa-wrench"></i></div>
+            <div class="mech-component building-brick color-yellow mech-gear"><i class="fas fa-cog"></i></div>
+            <div class="mech-component building-brick color-green mech-bolt"><i class="fas fa-bolt"></i></div>
+        </div>
+
+        <div class="content-block scroll-reveal">
+            <h3><i class="fas fa-graduation-cap"></i> Materi yang Dipelajari</h3>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <h3>Sistem Roda Gigi (Gears)</h3>
+                    <p>Memahami prinsip gear ratio, torsi, dan kecepatan putaran. Siswa belajar bagaimana roda gigi mengubah kecepatan dan kekuatan.</p>
+                    <div class="lego-visual">
+                        <div class="mech-component mini-brick color-gray mech-gear"><i class="fas fa-cog"></i></div>
+                        <div class="mech-component mini-brick color-silver mech-gear"><i class="fas fa-cog"></i></div>
+                        <div class="mech-component mini-brick color-orange mech-gear"><i class="fas fa-cog"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-dharmachakra"></i>
+                    </div>
+                    <h3>Pulley & Belt System</h3>
+                    <p>Eksplorasi sistem katrol dan sabuk untuk mentransmisikan gerakan dan energi antar komponen mekanik.</p>
+                    <div class="lego-visual">
+                        <div class="mech-component mini-brick color-blue mech-bolt"><i class="fas fa-bolt"></i></div>
+                        <div class="mech-component mini-brick color-orange mech-gear"><i class="fas fa-cog"></i></div>
+                        <div class="mech-component mini-brick color-yellow mech-bolt"><i class="fas fa-bolt"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>Tuas & Keseimbangan</h3>
+                    <p>Mempelajari prinsip pengungkit (lever), fulcrum, dan titik tumpu untuk menciptakan mekanisme pengangkat.</p>
+                    <div class="lego-visual">
+                        <div class="mech-component mini-brick color-green mech-wrench"><i class="fas fa-wrench"></i></div>
+                        <div class="mech-component mini-brick color-gray mech-gear"><i class="fas fa-cog"></i></div>
+                        <div class="mech-component mini-brick color-silver mech-bolt"><i class="fas fa-bolt"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>Struktur & Stabilitas</h3>
+                    <p>Membangun struktur robot yang kuat dan stabil menggunakan prinsip engineering dan arsitektur dasar.</p>
+                    <div class="lego-visual">
+                        <div class="mech-component mini-brick color-orange mech-bolt"><i class="fas fa-bolt"></i></div>
+                        <div class="mech-component mini-brick color-blue mech-gear"><i class="fas fa-cog"></i></div>
+                        <div class="mech-component mini-brick color-yellow mech-wrench"><i class="fas fa-wrench"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Motor & Transmisi</h3>
+                    <p>Pengenalan motor listrik sederhana dan cara mentransmisikan gerakan ke berbagai bagian robot.</p>
+                    <div class="lego-visual">
+                        <div class="mech-component mini-brick color-silver mech-bolt"><i class="fas fa-bolt"></i></div>
+                        <div class="mech-component mini-brick color-gray mech-gear"><i class="fas fa-cog"></i></div>
+                        <div class="mech-component mini-brick color-orange mech-gear"><i class="fas fa-cog"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Proyek Robot Fungsional</h3>
+                    <p>Membangun robot sederhana yang dapat bergerak, mengangkat, atau melakukan fungsi mekanik spesifik.</p>
+                    <div class="lego-visual">
+                        <div class="mech-component mini-brick color-blue mech-gear"><i class="fas fa-cog"></i></div>
+                        <div class="mech-component mini-brick color-green mech-wrench"><i class="fas fa-wrench"></i></div>
+                        <div class="mech-component mini-brick color-yellow mech-bolt"><i class="fas fa-bolt"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- LEGO Gallery Section -->
+        <div class="content-block scroll-reveal" style="margin-top: 4rem;">
+            <h3 style="text-align: center; font-size: 2rem; margin-bottom: 2rem;">
+                <i class="fas fa-images"></i> Galeri Komponen Mekanik
+            </h3>
+            <p style="text-align: center; color: #666; margin-bottom: 3rem;">
+                Berbagai komponen LEGO Technic dan mekanik yang digunakan dalam program Basic Mechanic
+            </p>
+            
+            <div class="lego-gallery">
+                <div class="gallery-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/basic-mechanic/mechanic.webp" alt="Motor cyle" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+                    <div class="gallery-content">
+                        <div class="mech-component color-gray mech-gear" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-cog"></i></div>
+                        <h4>LEGO Technic Gears</h4>
+                        <p>Berbagai ukuran roda gigi untuk sistem transmisi dan gear ratio</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/basic-mechanic/mobil.jpeg" alt="Motor cyle" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+                    <div class="gallery-content">
+                        <div class="mech-component color-silver mech-bolt" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-bolt"></i></div>
+                        <h4>Mechanical Parts</h4>
+                        <p>Komponen mekanik seperti axles, connectors, dan beams</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/basic-mechanic/motorcyle.jpeg" alt="Motor cyle" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+                    <div class="gallery-content">
+                        <div class="mech-component color-orange mech-wrench" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-wrench"></i></div>
+                        <h4>Motor & Power Units</h4>
+                        <p>Motor listrik dan power function untuk menggerakkan robot</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/basic-mechanic/tower.jpeg" alt="Motor cyle" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+                    <div class="gallery-content">
+                        <div class="mech-component color-blue mech-gear" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-cog"></i></div>
+                        <h4>Construction Set</h4>
+                        <p>Set lengkap untuk membangun berbagai model robot mekanik</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/basic-mechanic/fishing.webp" alt="Motor cyle" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+                    <div class="gallery-content">
+                        <div class="mech-component color-yellow mech-gear" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-cog"></i></div>
+                        <h4>Pulley System</h4>
+                        <p>Komponen katrol dan sabuk untuk sistem transmisi alternatif</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/basic-mechanic/mecha.webp" alt="Motor cyle" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+                    <div class="gallery-content">
+                        <div class="mech-component color-green mech-bolt" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-bolt"></i></div>
+                        <h4>Robot Projects</h4>
+                        <p>Hasil karya siswa - robot fungsional yang dapat bergerak</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-robot"></i> DC Robotic School</h3>
+                <p>Institusi pendidikan teknologi terdepan yang mengajarkan robotika dan coding dengan pendekatan inovatif dan menyenangkan.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/dc_robotic_school" target="_blank" rel="noopener noreferrer" title="Follow us on Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/628129743289?text=Halo%20DC%20Robotic%20School,%20saya%20tertarik%20untuk%20mengetahui%20lebih%20lanjut%20tentang%20program%20kursus%20robotika" target="_blank" rel="noopener noreferrer" title="Contact us on WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-graduation-cap"></i> Program Kami</h3>
+                <p><a href="mozaik.html">Mozaik</a></p>
+                <p><a href="wedo.html">WeDo</a></p>
+                <p><a href="basic-mechanic.html">Basic Mechanic</a></p>
+                <p><a href="robot.html">Robot</a></p>
+                <p><a href="arduino.html">Arduino</a></p>
+                <p><a href="scratch.html">Scratch</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-info-circle"></i> Informasi</h3>
+                <p><a href="gallery.html">Gallery</a></p>
+                <p><a href="pricing.html">Daftar Harga</a></p>
+                <p><a href="kontak.html">Kontak & Lokasi</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-map-marker-alt"></i> Kontak & Lokasi</h3>
+                <p><i class="fas fa-envelope"></i> info@dcrobotic.sch.id</p>
+                <p><i class="fas fa-phone"></i> +62 812-9743-289</p>
+                <p><i class="fas fa-map-marker-alt"></i> Cikarang Utara, Bekasi</p>
+                <p><i class="fas fa-clock"></i> Senin - Sabtu, 08:00 - 17:00</p>
+                
+                <!-- Google Maps Embed -->
+                <div class="footer-map" style="position: relative;">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.875974703297!2d107.17713289999999!3d-6.280031699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6985f4e3298a69%3A0xa630106e896ad37e!2sDC%20Robotic%20School!5e0!3m2!1sid!2sid!4v1760963869856!5m2!1sid!2sid" 
+                        width="100%" 
+                        height="200" 
+                        style="border:0; border-radius: 8px; margin-top: 1rem;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Lokasi DC Robotic School">
+                    </iframe>
+                    <a href="https://maps.app.goo.gl/djTmFpx8j2LE4FjD9" 
+                       target="_blank" 
+                       style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: block; cursor: pointer;">
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 DC Robotic School. All rights reserved. | Designed with ❤️ for Future Innovators</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/basic-mechanic.js"></script>
+</body>
+</html>

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arduino - Program Coding DC Robotic School</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+     <!-- Favicon -->
+     <link rel="icon" type="image/png" href="../assets/images/logo/logo.png" />
+     <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/logo/logo.png" />
+     <link rel="stylesheet" href="../assets/css/arduino.css">
+</head>
+<body>
+    <!-- Floating Code Icons -->
+    <div class="floating-codes">
+        <div class="floating-code pulse color-teal"><i class="fas fa-code"></i></div>
+        <div class="floating-code color-cyan"><i class="fas fa-microchip"></i></div>
+        <div class="floating-code pulse color-blue"><i class="fas fa-terminal"></i></div>
+        <div class="floating-code color-green"><i class="fas fa-bolt"></i></div>
+        <div class="floating-code pulse color-orange"><i class="fas fa-laptop-code"></i></div>
+        <div class="floating-code color-purple"><i class="fas fa-bug"></i></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-robot"></i>
+                DC Robotic
+            </a>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link nav-link-with-dropdown">Robotica <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <a href="mozaik.html">Mozaik</a>
+                        <a href="wedo.html">WeDo</a>
+                        <a href="basic-mechanic.html">Basic Mechanic</a>
+                        <a href="robot.html">Robot</a>
+                    </div>
+                    <div class="mobile-dropdown">
+                        <a href="mozaik.html">Mozaik</a>
+                        <a href="wedo.html">WeDo</a>
+                        <a href="basic-mechanic.html">Basic Mechanic</a>
+                        <a href="robot.html">Robot</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link nav-link-with-dropdown">Coding <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <a href="arduino.html">Arduino</a>
+                        <a href="scratch.html">Scratch</a>
+                    </div>
+                    <div class="mobile-dropdown">
+                        <a href="arduino.html" class="active-sub">Arduino</a>
+                        <a href="scratch.html">Scratch</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="gallery.html" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pricing.html" class="nav-link">Daftar Harga</a>
+                </li>
+                <li class="nav-item">
+                    <a href="kontak.html" class="nav-link">Kontak & Lokasi</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero hero-bg">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-laptop-code"></i> Program: Coding (11-12 tahun)
+            </div>
+            <h1>Arduino</h1>
+            <p>Belajar pemrograman mikrokontroler dan elektronika dasar</p>
+            
+            <!-- Arduino Showcase Animation -->
+            <div class="arduino-showcase">
+                <div class="arduino-component showcase-icon color-teal arduino-pulse">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="arduino-component showcase-icon color-cyan arduino-code">
+                    <i class="fas fa-microchip"></i>
+                </div>
+                <div class="arduino-component showcase-icon color-blue arduino-pulse">
+                    <i class="fas fa-terminal"></i>
+                </div>
+                <div class="arduino-component showcase-icon color-green arduino-code">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <div class="arduino-component showcase-icon color-orange arduino-pulse">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="section">
+        <div class="content-grid">
+            <div class="content-block scroll-reveal-left">
+                <h3><i class="fas fa-question-circle"></i> Apa itu Arduino?</h3>
+                
+                <!-- Arduino Visual Decoration -->
+                <div class="arduino-visual">
+                    <div class="arduino-component mini-icon color-teal arduino-pulse"><i class="fas fa-code"></i></div>
+                    <div class="arduino-component mini-icon color-cyan arduino-code"><i class="fas fa-microchip"></i></div>
+                    <div class="arduino-component mini-icon color-blue arduino-pulse"><i class="fas fa-terminal"></i></div>
+                    <div class="arduino-component mini-icon color-green arduino-code"><i class="fas fa-bolt"></i></div>
+                    <div class="arduino-component mini-icon color-orange arduino-pulse"><i class="fas fa-laptop-code"></i></div>
+                </div>
+                
+                <p>
+                    Arduino adalah platform pemrograman mikrokontroler open-source yang dirancang khusus untuk membuat proyek elektronik interaktif. Program ini cocok untuk anak usia 10+ tahun yang ingin belajar coding sambil membuat perangkat elektronik nyata.
+                </p>
+                <p>
+                    Siswa akan belajar bahasa pemrograman C/C++ melalui Arduino IDE, memahami konsep sensor dan aktuator, serta membuat berbagai proyek seperti lampu LED interaktif, sistem alarm, robot sederhana, dan banyak lagi. Arduino menjembatani dunia digital (software) dengan dunia fisik (hardware).
+                </p>
+            </div>
+
+            <div class="content-block scroll-reveal-right">
+                <h3><i class="fas fa-tools"></i> Tools yang Dipakai</h3>
+                <ul class="list">
+                    <li><i class="fas fa-microchip"></i> Arduino Board (Uno, Nano, Mega)</li>
+                    <li><i class="fas fa-laptop-code"></i> Arduino IDE (Software Pemrograman)</li>
+                    <li><i class="fas fa-plug"></i> Breadboard & Kabel Jumper</li>
+                    <li><i class="fas fa-lightbulb"></i> LED, Resistor, dan Komponen Elektronik</li>
+                    <li><i class="fas fa-sensor"></i> Sensor (Ultrasonik, LDR, PIR, dll)</li>
+                    <li><i class="fas fa-mobile-alt"></i> Motor DC, Servo, dan Buzzer</li>
+                </ul>
+                
+                <!-- Arduino Building Animation -->
+                <div class="arduino-visual">
+                    <div class="arduino-component mini-icon color-teal arduino-code"><i class="fas fa-code"></i></div>
+                    <div class="arduino-component mini-icon color-orange arduino-pulse"><i class="fas fa-bolt"></i></div>
+                    <div class="arduino-component mini-icon color-cyan arduino-code"><i class="fas fa-microchip"></i></div>
+                    <div class="arduino-component mini-icon color-blue arduino-pulse"><i class="fas fa-terminal"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Building Animation Section -->
+        <div class="building-animation scroll-reveal">
+            <div class="arduino-component building-icon color-teal arduino-pulse"><i class="fas fa-code"></i></div>
+            <div class="arduino-component building-icon color-cyan arduino-code"><i class="fas fa-microchip"></i></div>
+            <div class="arduino-component building-icon color-blue arduino-pulse"><i class="fas fa-terminal"></i></div>
+            <div class="arduino-component building-icon color-green arduino-code"><i class="fas fa-bolt"></i></div>
+            <div class="arduino-component building-icon color-orange arduino-pulse"><i class="fas fa-laptop-code"></i></div>
+            <div class="arduino-component building-icon color-purple arduino-code"><i class="fas fa-bug"></i></div>
+        </div>
+
+        <div class="content-block scroll-reveal">
+            <h3><i class="fas fa-graduation-cap"></i> Materi yang Dipelajari</h3>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Dasar Pemrograman C/C++</h3>
+                    <p>Mempelajari syntax dasar, variabel, tipe data, operator, kondisi (if-else), dan perulangan (loop) dalam bahasa C/C++.</p>
+                    <div class="arduino-visual">
+                        <div class="arduino-component mini-icon color-teal arduino-code"><i class="fas fa-code"></i></div>
+                        <div class="arduino-component mini-icon color-cyan arduino-pulse"><i class="fas fa-terminal"></i></div>
+                        <div class="arduino-component mini-icon color-blue arduino-code"><i class="fas fa-laptop-code"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>Digital I/O & Analog</h3>
+                    <p>Memahami pin digital dan analog pada Arduino, cara mengontrol LED, membaca tombol, dan menggunakan PWM.</p>
+                    <div class="arduino-visual">
+                        <div class="arduino-component mini-icon color-cyan arduino-pulse"><i class="fas fa-microchip"></i></div>
+                        <div class="arduino-component mini-icon color-blue arduino-code"><i class="fas fa-bolt"></i></div>
+                        <div class="arduino-component mini-icon color-green arduino-pulse"><i class="fas fa-plug"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Sensor & Input</h3>
+                    <p>Belajar menggunakan berbagai sensor seperti sensor jarak (ultrasonik), sensor cahaya (LDR), dan sensor gerak (PIR).</p>
+                    <div class="arduino-visual">
+                        <div class="arduino-component mini-icon color-blue arduino-code"><i class="fas fa-wifi"></i></div>
+                        <div class="arduino-component mini-icon color-green arduino-pulse"><i class="fas fa-eye"></i></div>
+                        <div class="arduino-component mini-icon color-orange arduino-code"><i class="fas fa-chart-line"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Aktuator & Output</h3>
+                    <p>Mengontrol motor DC, servo motor, buzzer, dan LCD display untuk membuat output yang interaktif.</p>
+                    <div class="arduino-visual">
+                        <div class="arduino-component mini-icon color-green arduino-pulse"><i class="fas fa-mobile-alt"></i></div>
+                        <div class="arduino-component mini-icon color-orange arduino-code"><i class="fas fa-volume-up"></i></div>
+                        <div class="arduino-component mini-icon color-purple arduino-pulse"><i class="fas fa-tv"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>Serial Communication</h3>
+                    <p>Memahami komunikasi serial antara Arduino dan komputer untuk debugging dan monitoring data real-time.</p>
+                    <div class="arduino-visual">
+                        <div class="arduino-component mini-icon color-orange arduino-code"><i class="fas fa-project-diagram"></i></div>
+                        <div class="arduino-component mini-icon color-purple arduino-pulse"><i class="fas fa-exchange-alt"></i></div>
+                        <div class="arduino-component mini-icon color-teal arduino-code"><i class="fas fa-terminal"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Proyek IoT & Robotik</h3>
+                    <p>Membuat proyek nyata seperti sistem smart home, robot obstacle avoidance, weather station, dan banyak lagi.</p>
+                    <div class="arduino-visual">
+                        <div class="arduino-component mini-icon color-purple arduino-pulse"><i class="fas fa-robot"></i></div>
+                        <div class="arduino-component mini-icon color-teal arduino-code"><i class="fas fa-wifi"></i></div>
+                        <div class="arduino-component mini-icon color-cyan arduino-pulse"><i class="fas fa-home"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Program yang Digunakan Section -->
+        <div class="content-block scroll-reveal" style="margin-top: 4rem;">
+            <h3 style="text-align: center; font-size: 2rem; margin-bottom: 2rem;">
+                <i class="fas fa-desktop"></i> Program yang Digunakan
+            </h3>
+            <p style="text-align: center; color: #666; margin-bottom: 3rem;">
+                Software dan platform yang digunakan dalam pembelajaran Arduino
+            </p>
+            
+            <div class="arduino-gallery">
+                <div class="gallery-card">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, rgba(0,151,157,0.2), rgba(0,151,157,0.05)), url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80') center/cover;">
+                    </div>
+                    <div class="gallery-content">
+                        <div class="arduino-component color-teal arduino-pulse" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-laptop-code"></i></div>
+                        <h4>Arduino IDE</h4>
+                        <p>Software utama untuk menulis, compile, dan upload code ke board Arduino</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, rgba(0,180,216,0.2), rgba(0,180,216,0.05)), url('https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80') center/cover;">
+                    </div>
+                    <div class="gallery-content">
+                        <div class="arduino-component color-cyan arduino-code" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-code"></i></div>
+                        <h4>C/C++ Language</h4>
+                        <p>Bahasa pemrograman yang digunakan untuk menulis logic dan algoritma</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, rgba(0,119,182,0.2), rgba(0,119,182,0.05)), url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80') center/cover;">
+                    </div>
+                    <div class="gallery-content">
+                        <div class="arduino-component color-blue arduino-pulse" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-terminal"></i></div>
+                        <h4>Serial Monitor</h4>
+                        <p>Tool untuk debugging dan monitoring data real-time dari Arduino</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, rgba(6,214,160,0.2), rgba(6,214,160,0.05)), url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80') center/cover;">
+                    </div>
+                    <div class="gallery-content">
+                        <div class="arduino-component color-green arduino-code" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-book-open"></i></div>
+                        <h4>Library Manager</h4>
+                        <p>Akses ke ribuan library untuk mempermudah penggunaan sensor dan modul</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, rgba(247,127,0,0.2), rgba(247,127,0,0.05)), url('https://images.unsplash.com/photo-1587620962725-abab7fe55159?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80') center/cover;">
+                    </div>
+                    <div class="gallery-content">
+                        <div class="arduino-component color-orange arduino-pulse" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-sitemap"></i></div>
+                        <h4>Fritzing</h4>
+                        <p>Software untuk desain skematik rangkaian elektronik dan PCB layout</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, rgba(157,78,221,0.2), rgba(157,78,221,0.05)), url('https://images.unsplash.com/photo-1504639725590-34d0984388bd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80') center/cover;">
+                    </div>
+                    <div class="gallery-content">
+                        <div class="arduino-component color-purple arduino-code" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-cloud"></i></div>
+                        <h4>Arduino Cloud</h4>
+                        <p>Platform IoT untuk membuat proyek Arduino yang terhubung ke internet</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-robot"></i> DC Robotic School</h3>
+                <p>Institusi pendidikan teknologi terdepan yang mengajarkan robotika dan coding dengan pendekatan inovatif dan menyenangkan.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/dc_robotic_school" target="_blank" rel="noopener noreferrer" title="Follow us on Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/628129743289?text=Halo%20DC%20Robotic%20School,%20saya%20tertarik%20untuk%20mengetahui%20lebih%20lanjut%20tentang%20program%20kursus%20robotika" target="_blank" rel="noopener noreferrer" title="Contact us on WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-graduation-cap"></i> Program Kami</h3>
+                <p><a href="mozaik.html">Mozaik</a></p>
+                <p><a href="wedo.html">WeDo</a></p>
+                <p><a href="basic-mechanic.html">Basic Mechanic</a></p>
+                <p><a href="robot.html">Robot</a></p>
+                <p><a href="arduino.html">Arduino</a></p>
+                <p><a href="scratch.html">Scratch</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-info-circle"></i> Informasi</h3>
+                <p><a href="gallery.html">Gallery</a></p>
+                <p><a href="pricing.html">Daftar Harga</a></p>
+                <p><a href="kontak.html">Kontak & Lokasi</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-map-marker-alt"></i> Kontak & Lokasi</h3>
+                <p><i class="fas fa-envelope"></i> info@dcrobotic.sch.id</p>
+                <p><i class="fas fa-phone"></i> +62 812-9743-289</p>
+                <p><i class="fas fa-map-marker-alt"></i> Cikarang Utara, Bekasi</p>
+                <p><i class="fas fa-clock"></i> Senin - Sabtu, 08:00 - 17:00</p>
+                
+                <!-- Google Maps Embed -->
+                <div class="footer-map" style="position: relative;">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.875974703297!2d107.17713289999999!3d-6.280031699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6985f4e3298a69%3A0xa630106e896ad37e!2sDC%20Robotic%20School!5e0!3m2!1sid!2sid!4v1760963869856!5m2!1sid!2sid" 
+                        width="100%" 
+                        height="200" 
+                        style="border:0; border-radius: 8px; margin-top: 1rem;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Lokasi DC Robotic School">
+                    </iframe>
+                    <a href="https://maps.app.goo.gl/djTmFpx8j2LE4FjD9" 
+                       target="_blank" 
+                       style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: block; cursor: pointer;">
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 DC Robotic School. All rights reserved. | Designed with ❤️ for Future Innovators</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/arduino.js"></script>
+</body>
+</html>

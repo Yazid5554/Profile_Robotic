@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mozaik - Program Robotika DC Robotic School</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"></noscript>
+     <!-- Favicon -->
+     <link rel="icon" type="image/png" href="../assets/images/logo/logo.png" />
+     <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/logo/logo.png" />
+     <link rel="stylesheet" href="../assets/css/mozaik.css">
+
+</head>
+<body>
+    <!-- Floating LEGO Decorations -->
+    <div class="floating-legos">
+        <div class="floating-lego lego-red"><i class="fas fa-cube"></i></div>
+        <div class="floating-lego lego-blue"><i class="fas fa-cube"></i></div>
+        <div class="floating-lego lego-green"><i class="fas fa-cube"></i></div>
+        <div class="floating-lego lego-yellow"><i class="fas fa-cube"></i></div>
+        <div class="floating-lego lego-orange"><i class="fas fa-cube"></i></div>
+        <div class="floating-lego lego-purple"><i class="fas fa-cube"></i></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-robot"></i>
+                DC Robotic
+            </a>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link nav-link-with-dropdown active">Robotica <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <a href="mozaik.html">Mozaik</a>
+                        <a href="wedo.html">WeDo</a>
+                        <a href="basic-mechanic.html">Basic Mechanic</a>
+                        <a href="robot.html">Robot</a>
+                    </div>
+                    <div class="mobile-dropdown">
+                        <a href="mozaik.html" class="active-sub">Mozaik</a>
+                        <a href="wedo.html">WeDo</a>
+                        <a href="basic-mechanic.html">Basic Mechanic</a>
+                        <a href="robot.html">Robot</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link nav-link-with-dropdown">Coding <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <a href="arduino.html">Arduino</a>
+                        <a href="scratch.html">Scratch</a>
+                    </div>
+                    <div class="mobile-dropdown">
+                        <a href="arduino.html">Arduino</a>
+                        <a href="scratch.html">Scratch</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="gallery.html" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pricing.html" class="nav-link">Daftar Harga</a>
+                </li>
+                <li class="nav-item">
+                    <a href="kontak.html" class="nav-link">Kontak & Lokasi</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero hero-bg">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-cubes"></i> Level: Pemula  (4-5 tahun)
+            </div>
+            <h1 class="hero-title">Mozaik</h1>
+            <p>Membangun fondasi kreativitas dan logika melalui permainan konstruksi</p>
+            
+            <!-- LEGO Showcase Animation -->
+            <div class="lego-showcase">
+                <div class="lego-brick showcase-brick lego-red">
+                    <i class="fas fa-cube"></i>
+                </div>
+                <div class="lego-brick showcase-brick lego-blue">
+                    <i class="fas fa-cube"></i>
+                </div>
+                <div class="lego-brick showcase-brick lego-green">
+                    <i class="fas fa-cube"></i>
+                </div>
+                <div class="lego-brick showcase-brick lego-yellow">
+                    <i class="fas fa-cube"></i>
+                </div>
+                <div class="lego-brick showcase-brick lego-orange">
+                    <i class="fas fa-cube"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="section">
+        <div class="content-grid">
+            <div class="content-block scroll-reveal-left">
+                <h3><i class="fas fa-question-circle"></i> Apa itu Mozaik?</h3>
+                
+                <!-- LEGO Visual Decoration -->
+                <div class="lego-visual">
+                    <div class="lego-brick mini-brick lego-red"><i class="fas fa-cube"></i></div>
+                    <div class="lego-brick mini-brick lego-blue"><i class="fas fa-cube"></i></div>
+                    <div class="lego-brick mini-brick lego-green"><i class="fas fa-cube"></i></div>
+                    <div class="lego-brick mini-brick lego-yellow"><i class="fas fa-cube"></i></div>
+                    <div class="lego-brick mini-brick lego-orange"><i class="fas fa-cube"></i></div>
+                </div>
+                
+                <p>
+                    Mozaik adalah program pembelajaran robotika tingkat dasar untuk anak usia 4-6 tahun. Program ini dirancang khusus untuk memperkenalkan konsep dasar konstruksi, warna, bentuk, dan pola melalui permainan LEGO yang menyenangkan dan edukatif.
+                </p>
+                <p>
+                    Melalui Mozaik, anak-anak akan mengembangkan kemampuan motorik halus, kreativitas, pemecahan masalah sederhana, dan pengenalan dasar terhadap struktur dan keseimbangan. Program ini menjadi fondasi penting sebelum melanjutkan ke level robotika yang lebih kompleks.
+                </p>
+            </div>
+
+            <div class="content-block scroll-reveal-right">
+                <h3><i class="fas fa-tools"></i> Tools yang Dipakai</h3>
+                <ul class="list">
+                    <li><i class="fas fa-cube"></i> LEGO DUPLO Building Blocks</li>
+                    <li><i class="fas fa-palette"></i> Balok konstruksi berwarna-warni</li>
+                    <li><i class="fas fa-shapes"></i> Panel dasar dan baseplate</li>
+                    <li><i class="fas fa-puzzle-piece"></i> Set mozaik edukatif</li>
+                    <li><i class="fas fa-th"></i> Kartu pola dan panduan visual</li>
+                    <li><i class="fas fa-book-open"></i> Buku aktivitas interaktif</li>
+                </ul>
+                
+                <!-- LEGO Building Animation -->
+                <div class="lego-visual">
+                    <div class="lego-brick mini-brick lego-purple"><i class="fas fa-cube"></i></div>
+                    <div class="lego-brick mini-brick lego-orange"><i class="fas fa-cube"></i></div>
+                    <div class="lego-brick mini-brick lego-blue"><i class="fas fa-cube"></i></div>
+                    <div class="lego-brick mini-brick lego-green"><i class="fas fa-cube"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Building Animation Section -->
+        <div class="building-animation scroll-reveal">
+            <div class="lego-brick building-brick lego-red"><i class="fas fa-cube"></i></div>
+            <div class="lego-brick building-brick lego-blue"><i class="fas fa-cube"></i></div>
+            <div class="lego-brick building-brick lego-green"><i class="fas fa-cube"></i></div>
+            <div class="lego-brick building-brick lego-yellow"><i class="fas fa-cube"></i></div>
+            <div class="lego-brick building-brick lego-orange"><i class="fas fa-cube"></i></div>
+            <div class="lego-brick building-brick lego-purple"><i class="fas fa-cube"></i></div>
+        </div>
+
+        <div class="content-block scroll-reveal">
+            <h3><i class="fas fa-graduation-cap"></i> Materi yang Dipelajari</h3>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-icon lego-red">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Pengenalan Warna</h3>
+                    <p>Belajar mengenal dan membedakan berbagai warna dasar melalui blok LEGO. Anak-anak akan memahami konsep pengelompokan berdasarkan warna.</p>
+                    <div class="lego-visual">
+                        <div class="lego-brick mini-brick lego-red"><i class="fas fa-cube"></i></div>
+                        <div class="lego-brick mini-brick lego-blue"><i class="fas fa-cube"></i></div>
+                        <div class="lego-brick mini-brick lego-green"><i class="fas fa-cube"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon lego-blue">
+                        <i class="fas fa-shapes"></i>
+                    </div>
+                    <h3>Bentuk & Ukuran</h3>
+                    <p>Mengenal berbagai bentuk geometri dasar dan perbedaan ukuran blok. Memahami konsep besar-kecil, panjang-pendek, dan tinggi-rendah.</p>
+                    <div class="lego-visual">
+                        <div class="lego-brick mini-brick lego-yellow"><i class="fas fa-cube"></i></div>
+                        <div class="lego-brick mini-brick lego-orange"><i class="fas fa-cube"></i></div>
+                        <div class="lego-brick mini-brick lego-purple"><i class="fas fa-cube"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon lego-green">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3>Susunan & Pola</h3>
+                    <p>Membuat pola sederhana dengan mengurutkan warna dan bentuk. Melatih kemampuan untuk mengikuti dan menciptakan pola berulang.</p>
+                    <div class="lego-visual">
+                        <div class="lego-brick mini-brick lego-red"><i class="fas fa-cube"></i></div>
+                        <div class="lego-brick mini-brick lego-blue"><i class="fas fa-cube"></i></div>
+                        <div class="lego-brick mini-brick lego-red"><i class="fas fa-cube"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon lego-yellow">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Konstruksi Dasar</h3>
+                    <p>Belajar menyusun balok untuk membuat struktur sederhana seperti menara, rumah, dan jembatan. Memahami konsep keseimbangan dan stabilitas.</p>
+                    <div class="lego-visual">
+                        <div class="lego-brick mini-brick lego-green"><i class="fas fa-cube"></i></div>
+                        <div class="lego-brick mini-brick lego-yellow"><i class="fas fa-cube"></i></div>
+                        <div class="lego-brick mini-brick lego-blue"><i class="fas fa-cube"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon lego-orange">
+                        <i class="fas fa-hand-pointer"></i>
+                    </div>
+                    <h3>Motorik Halus</h3>
+                    <p>Melatih koordinasi tangan dan mata melalui aktivitas menyusun dan merakit blok. Mengembangkan keterampilan genggaman dan presisi.</p>
+                    <div class="lego-visual">
+                        <div class="lego-brick mini-brick lego-orange"><i class="fas fa-cube"></i></div>
+                        <div class="lego-brick mini-brick lego-purple"><i class="fas fa-cube"></i></div>
+                        <div class="lego-brick mini-brick lego-red"><i class="fas fa-cube"></i></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon lego-purple">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Kreativitas Bebas</h3>
+                    <p>Sesi eksplorasi di mana anak bebas berimajinasi dan membuat karya sendiri. Mendorong ekspresi kreatif dan kepercayaan diri.</p>
+                    <div class="lego-visual">
+                        <div class="lego-brick mini-brick lego-yellow"><i class="fas fa-cube"></i></div>
+                        <div class="lego-brick mini-brick lego-green"><i class="fas fa-cube"></i></div>
+                        <div class="lego-brick mini-brick lego-orange"><i class="fas fa-cube"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- LEGO Gallery Section -->
+        <div class="content-block scroll-reveal" style="margin-top: 4rem;">
+            <h3 style="text-align: center; font-size: 2rem; margin-bottom: 2rem;">
+                <i class="fas fa-images"></i> Galeri Aktivitas Mozaik
+            </h3>
+            <p style="text-align: center; color: #666; margin-bottom: 3rem;">
+                Berbagai aktivitas seru dan edukatif dalam program Mozaik untuk anak usia 4-6 tahun
+            </p>
+            
+            <div class="lego-gallery">
+                <div class="gallery-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                   <img src="../assets/images/mozaik/Bus_3D.jpeg" alt="bus 3D" style="max-width: 100%; max-height: 100%; object-fit: cover; border-radius: 12px;">
+                </div>
+
+                    <div class="gallery-content">
+                        <div class="lego-brick lego-red" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-cube"></i></div>
+                        <h4>Bus 3D</h4>
+                        <p>Balok DUPLO yang aman dan mudah digenggam untuk anak-anak</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/mozaik/Lion_3D.jpeg" alt="Lion 3D" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+
+                    <div class="gallery-content">
+                        <div class="lego-brick lego-blue" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-cube"></i></div>
+                        <h4>Lion 3D</h4>
+                        <p>Pengenalan warna melalui sorting dan pengelompokan blok</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/mozaik/Mario.jpeg" alt="mario 2D" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+                    <div class="gallery-content">
+                        <div class="lego-brick lego-green" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-cube"></i></div>
+                        <h4>Mario 2D</h4>
+                        <p>Sesi kreativitas tanpa batas untuk eksplorasi anak</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/mozaik/The_airpot.jpeg" alt="The Airpot 3D" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+                    <div class="gallery-content">
+                        <div class="lego-brick lego-yellow" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-cube"></i></div>
+                        <h4>The Airpot</h4>
+                        <p>Latihan mengikuti dan membuat pola sederhana</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/mozaik/The_city.jpeg" alt="The City" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+                    <div class="gallery-content">
+                        <div class="lego-brick lego-orange" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-cube"></i></div>
+                        <h4>The City</h4>
+                        <p>Kreasi anak-anak dari berbagai sesi pembelajaran</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/mozaik/Transformers_3D.jpeg" alt="Transformers 3D" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+                    <div class="gallery-content">
+                        <div class="lego-brick lego-purple" style="font-size: 40px; margin-bottom: 1rem;"><i class="fas fa-cube"></i></div>
+                        <h4>Transformers 3D</h4>
+                        <p>Suasana pembelajaran yang fun dan engaging</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-robot"></i> DC Robotic School</h3>
+                <p>Institusi pendidikan teknologi terdepan yang mengajarkan robotika dan coding dengan pendekatan inovatif dan menyenangkan.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/dc_robotic_school" target="_blank" rel="noopener noreferrer" title="Follow us on Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/628129743289?text=Halo%20DC%20Robotic%20School,%20saya%20tertarik%20untuk%20mengetahui%20lebih%20lanjut%20tentang%20program%20kursus%20robotika" target="_blank" rel="noopener noreferrer" title="Contact us on WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-graduation-cap"></i> Program Kami</h3>
+                <p><a href="mozaik.html">Mozaik</a></p>
+                <p><a href="wedo.html">WeDo</a></p>
+                <p><a href="basic-mechanic.html">Basic Mechanic</a></p>
+                <p><a href="robot.html">Robot</a></p>
+                <p><a href="arduino.html">Arduino</a></p>
+                <p><a href="scratch.html">Scratch</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-info-circle"></i> Informasi</h3>
+                <p><a href="gallery.html">Gallery</a></p>
+                <p><a href="pricing.html">Daftar Harga</a></p>
+                <p><a href="kontak.html">Kontak & Lokasi</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-map-marker-alt"></i> Kontak & Lokasi</h3>
+                <p><i class="fas fa-envelope"></i> info@dcrobotic.sch.id</p>
+                <p><i class="fas fa-phone"></i> +62 812-9743-289</p>
+                <p><i class="fas fa-map-marker-alt"></i> Cikarang Utara, Bekasi</p>
+                <p><i class="fas fa-clock"></i> Senin - Sabtu, 08:00 - 17:00</p>
+                
+                <!-- Google Maps Embed -->
+                <div class="footer-map" style="position: relative;">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.875974703297!2d107.17713289999999!3d-6.280031699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6985f4e3298a69%3A0xa630106e896ad37e!2sDC%20Robotic%20School!5e0!3m2!1sid!2sid!4v1760963869856!5m2!1sid!2sid" 
+                        width="100%" 
+                        height="200" 
+                        style="border:0; border-radius: 8px; margin-top: 1rem;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Lokasi DC Robotic School">
+                    </iframe>
+                    <a href="https://maps.app.goo.gl/djTmFpx8j2LE4FjD9" 
+                       target="_blank" 
+                       style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: block; cursor: pointer;">
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 DC Robotic School. All rights reserved. | Designed with ❤️ for Future Innovators</p>
+        </div>
+    </footer>
+        <script src="../assets/js/mozaik.js"></script>
+</body>
+</html>

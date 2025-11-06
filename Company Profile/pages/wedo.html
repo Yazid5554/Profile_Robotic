@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WeDo - Program Robotika DC Robotic School</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+ <!-- Favicon -->
+ <link rel="icon" type="image/png" href="../assets/images/logo/logo.png" />
+ <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/logo/logo.png" />
+ <link rel="stylesheet" href="../assets/css/wedo.css">
+</head>
+<body>
+<!-- Floating Robot Decorations -->
+<div class="floating-robots">
+<i class="fas fa-robot floating-robot"></i>
+<i class="fas fa-cog floating-robot"></i>
+<i class="fas fa-microchip floating-robot"></i>
+<i class="fas fa-satellite-dish floating-robot"></i>
+<i class="fas fa-bolt floating-robot"></i>
+<i class="fas fa-wrench floating-robot"></i>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar">
+<div class="nav-container">
+<a href="index.html" class="logo">
+    <i class="fas fa-robot"></i>
+    DC Robotic
+</a>
+<div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<ul class="nav-menu" id="nav-menu">
+    <li class="nav-item">
+        <a href="index.html" class="nav-link">Home</a>
+    </li>
+    <li class="nav-item">
+        <a href="#" class="nav-link nav-link-with-dropdown">Robotica <i class="fas fa-chevron-down"></i></a>
+        <div class="dropdown">
+            <a href="mozaik.html">Mozaik</a>
+            <a href="wedo.html">WeDo</a>
+            <a href="basic-mechanic.html">Basic Mechanic</a>
+            <a href="robot.html">Robot</a>
+        </div>
+        <div class="mobile-dropdown">
+            <a href="mozaik.html">Mozaik</a>
+            <a href="wedo.html" class="active-sub">WeDo</a>
+            <a href="basic-mechanic.html">Basic Mechanic</a>
+            <a href="robot.html">Robot</a>
+        </div>
+    </li>
+    <li class="nav-item">
+        <a href="#" class="nav-link nav-link-with-dropdown">Coding <i class="fas fa-chevron-down"></i></a>
+        <div class="dropdown">
+            <a href="arduino.html">Arduino</a>
+            <a href="scratch.html">Scratch</a>
+        </div>
+        <div class="mobile-dropdown">
+            <a href="arduino.html">Arduino</a>
+            <a href="scratch.html">Scratch</a>
+        </div>
+    </li>
+    <li class="nav-item">
+        <a href="gallery.html" class="nav-link">Gallery</a>
+    </li>
+    <li class="nav-item">
+        <a href="pricing.html" class="nav-link">Daftar Harga</a>
+    </li>
+    <li class="nav-item">
+        <a href="kontak.html" class="nav-link">Kontak & Lokasi</a>
+    </li>
+</ul>
+</div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero hero-bg">
+<div class="hero-content">
+<div class="hero-badge">
+    <i class="fas fa-robot"></i> Level: Mengah (6-7 tahun)
+</div>
+<h1 class="hero-title">WeDo</h1>
+<p>Belajar Robotik Interaktif dengan LEGO WeDo 1.0 & 2.0</p>
+
+<!-- Robot Showcase Animation -->
+<div class="robot-showcase">
+    <div class="showcase-item"><i class="fas fa-robot"></i></div>
+    <div class="showcase-item"><i class="fas fa-cog"></i></div>
+    <div class="showcase-item"><i class="fas fa-satellite-dish"></i></div>
+    <div class="showcase-item"><i class="fas fa-laptop-code"></i></div>
+</div>
+</div>
+</section>
+
+<!-- Main Content -->
+<section class="section">
+<div class="content-grid">
+<div class="content-block scroll-reveal-left">
+    <h3><i class="fas fa-question-circle"></i> Apa itu WeDo?</h3>
+    
+    <!-- Robot Visual Decoration -->
+    <div class="robot-visual">
+        <div class="mini-icon"><i class="fas fa-robot"></i></div>
+        <div class="mini-icon"><i class="fas fa-cog"></i></div>
+        <div class="mini-icon"><i class="fas fa-satellite-dish"></i></div>
+        <div class="mini-icon"><i class="fas fa-laptop-code"></i></div>
+    </div>
+    
+    <p>
+        <strong>LEGO WeDo</strong> adalah program pembelajaran robotik untuk anak-anak usia 7-10 tahun yang menggunakan kit konstruksi LEGO khusus dengan motor dan sensor. Program ini dirancang untuk memperkenalkan konsep dasar robotika, mekanika, dan pemrograman visual dengan cara yang menyenangkan dan interaktif.
+    </p>
+    <p>
+        DC Robotic menggunakan <strong>WeDo 1.0</strong> dan <strong>WeDo 2.0</strong> untuk memberikan pengalaman pembelajaran yang komprehensif. Anak-anak belajar membangun robot sederhana menggunakan balok LEGO, memasang motor dan sensor, kemudian memprogram robot mereka untuk melakukan berbagai aksi seperti bergerak, berputar, mendeteksi gerakan, dan mengeluarkan suara.
+    </p>
+</div>
+
+<div class="content-block scroll-reveal-right">
+    <h3><i class="fas fa-tools"></i> Perbedaan WeDo 1.0 & 2.0</h3>
+    <div style="background: #f0f9ff; padding: 1.5rem; border-radius: 10px; margin-bottom: 1.5rem; border-left: 4px solid #3b82f6;">
+        <h4 style="color: #1e40af; margin-bottom: 0.5rem;"><i class="fas fa-star"></i> WeDo 1.0</h4>
+        <ul class="list">
+            <li><i class="fas fa-check-circle"></i> Koneksi USB ke komputer</li>
+            <li><i class="fas fa-check-circle"></i> 1 Motor dan 2 Sensor (Motion & Tilt)</li>
+            <li><i class="fas fa-check-circle"></i> 158 balok LEGO</li>
+            <li><i class="fas fa-check-circle"></i> Software berbasis Scratch</li>
+        </ul>
+    </div>
+    
+    <div style="background: #f0fdf4; padding: 1.5rem; border-radius: 10px; border-left: 4px solid #10b981;">
+        <h4 style="color: #047857; margin-bottom: 0.5rem;"><i class="fas fa-star"></i> WeDo 2.0</h4>
+        <ul class="list">
+            <li><i class="fas fa-check-circle"></i> Koneksi Bluetooth/wireless</li>
+            <li><i class="fas fa-check-circle"></i> SmartHub terintegrasi</li>
+            <li><i class="fas fa-check-circle"></i> 280+ balok LEGO</li>
+            <li><i class="fas fa-check-circle"></i> Aplikasi lebih modern & user-friendly</li>
+        </ul>
+    </div>
+    
+    <!-- Robot Building Animation -->
+    <div class="robot-visual">
+        <div class="mini-icon"><i class="fas fa-wrench"></i></div>
+        <div class="mini-icon"><i class="fas fa-plug"></i></div>
+        <div class="mini-icon"><i class="fas fa-bolt"></i></div>
+    </div>
+</div>
+</div>
+
+<!-- Gear Animation Section -->
+<div class="gear-animation scroll-reveal">
+<i class="fas fa-cog gear-icon"></i>
+<i class="fas fa-cog gear-icon"></i>
+<i class="fas fa-cog gear-icon"></i>
+</div>
+
+<!-- Tools Grid Section -->
+<div class="scroll-reveal">
+<h2>Komponen LEGO WeDo</h2>
+<div class="tools-grid">
+    <div class="tool-card">
+        <div class="tool-icon">
+            <i class="fas fa-cubes"></i>
+        </div>
+        <div class="tool-content">
+            <h4>LEGO Bricks</h4>
+            <p>158-280+ balok LEGO berwarna untuk membangun robot</p>
+        </div>
+    </div>
+
+    <div class="tool-card">
+        <div class="tool-icon">
+            <i class="fas fa-microchip"></i>
+        </div>
+        <div class="tool-content">
+            <h4>USB Hub / SmartHub</h4>
+            <p>Otak robot yang menghubungkan motor dan sensor ke komputer</p>
+        </div>
+    </div>
+
+    <div class="tool-card">
+        <div class="tool-icon">
+            <i class="fas fa-cog"></i>
+        </div>
+        <div class="tool-content">
+            <h4>Motor & Gears</h4>
+            <p>Motor listrik dan sistem gear untuk menggerakkan robot</p>
+        </div>
+    </div>
+
+    <div class="tool-card">
+        <div class="tool-icon">
+            <i class="fas fa-satellite-dish"></i>
+        </div>
+        <div class="tool-content">
+            <h4>Motion Sensor</h4>
+            <p>Mendeteksi objek dan gerakan di sekitar robot</p>
+        </div>
+    </div>
+
+    <div class="tool-card">
+        <div class="tool-icon">
+            <i class="fas fa-balance-scale"></i>
+        </div>
+        <div class="tool-content">
+            <h4>Tilt Sensor</h4>
+            <p>Mendeteksi kemiringan dan orientasi robot</p>
+        </div>
+    </div>
+
+    <div class="tool-card">
+        <div class="tool-icon">
+            <i class="fas fa-laptop-code"></i>
+        </div>
+        <div class="tool-content">
+            <h4>WeDo Software</h4>
+            <p>Platform pemrograman visual drag-and-drop</p>
+        </div>
+    </div>
+</div>
+</div>
+
+<!-- Materi Pembelajaran -->
+<div class="content-block scroll-reveal" style="margin-top: 4rem;">
+<h3><i class="fas fa-graduation-cap"></i> Materi yang Dipelajari</h3>
+<div class="cards">
+    <div class="card">
+        <div class="card-icon">
+            <i class="fas fa-hammer"></i>
+        </div>
+        <h3>Konstruksi Robot</h3>
+        <p>Membangun struktur robot dengan balok LEGO, memasang motor, sensor, dan memahami mekanisme roda serta gear untuk menciptakan robot yang stabil dan fungsional.</p>
+        <div class="robot-visual">
+            <div class="mini-icon"><i class="fas fa-wrench"></i></div>
+            <div class="mini-icon"><i class="fas fa-cog"></i></div>
+            <div class="mini-icon"><i class="fas fa-hammer"></i></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-icon">
+            <i class="fas fa-code"></i>
+        </div>
+        <h3>Pemrograman Visual</h3>
+        <p>Belajar coding dengan blok visual drag-and-drop, logika sekuensial, penggunaan loop (pengulangan), dan kondisi sederhana (if-then) untuk mengontrol robot.</p>
+        <div class="robot-visual">
+            <div class="mini-icon"><i class="fas fa-laptop-code"></i></div>
+            <div class="mini-icon"><i class="fas fa-gamepad"></i></div>
+            <div class="mini-icon"><i class="fas fa-mobile-alt"></i></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-icon">
+            <i class="fas fa-satellite-dish"></i>
+        </div>
+        <h3>Sensor & Interaksi</h3>
+        <p>Menggunakan motion sensor dan tilt sensor untuk membuat robot yang dapat merespons lingkungan sekitar dengan suara, lampu, dan gerakan.</p>
+        <div class="robot-visual">
+            <div class="mini-icon"><i class="fas fa-broadcast-tower"></i></div>
+            <div class="mini-icon"><i class="fas fa-volume-up"></i></div>
+            <div class="mini-icon"><i class="fas fa-lightbulb"></i></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-icon">
+            <i class="fas fa-flask"></i>
+        </div>
+        <h3>Konsep STEM</h3>
+        <p>Mengintegrasikan Science (gaya & gerak), Technology (motor & sensor), Engineering (desain robot), dan Math (pengukuran & sudut) dalam satu proyek.</p>
+        <div class="robot-visual">
+            <div class="mini-icon"><i class="fas fa-microscope"></i></div>
+            <div class="mini-icon"><i class="fas fa-ruler-combined"></i></div>
+            <div class="mini-icon"><i class="fas fa-calculator"></i></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-icon">
+            <i class="fas fa-project-diagram"></i>
+        </div>
+        <h3>Project-Based Learning</h3>
+        <p>Membuat proyek nyata seperti robot hewan, mesin sederhana, simulasi bencana alam, lengkap dengan presentasi dan storytelling.</p>
+        <div class="robot-visual">
+            <div class="mini-icon"><i class="fas fa-paw"></i></div>
+            <div class="mini-icon"><i class="fas fa-helicopter"></i></div>
+            <div class="mini-icon"><i class="fas fa-wind"></i></div>
+        </div>
+    </div>
+</div>
+</div>
+
+<!-- Program Software -->
+<div class="content-block scroll-reveal" style="margin-top: 4rem;">
+<h3><i class="fas fa-laptop-code"></i> Program yang Digunakan</h3>
+
+<div style="margin-top: 2rem; background: #f0f9ff; padding: 2rem; border-radius: 15px; border-left: 4px solid #2d5aa0;">
+    <h4 style="color: #2d5aa0; margin-bottom: 1rem; font-size: 1.5rem;">
+        <i class="fab fa-lego"></i> LEGO WeDo Software
+    </h4>
+    <ul class="list">
+        <li><i class="fas fa-check-circle"></i> Interface visual drag-and-drop yang mudah dipahami</li>
+        <li><i class="fas fa-check-circle"></i> Library proyek dengan panduan step-by-step</li>
+        <li><i class="fas fa-check-circle"></i> Coding blocks untuk motor, sensor, suara, dan display</li>
+        <li><i class="fas fa-check-circle"></i> Documentation tool untuk membuat laporan proyek</li>
+        <li><i class="fas fa-check-circle"></i> Compatible dengan Windows, macOS, iOS, Android, Chromebook</li>
+        <li><i class="fas fa-check-circle"></i> Mendukung WeDo 1.0 dan WeDo 2.0</li>
+    </ul>
+</div>
+</div>
+</div>
+
+<!-- Gallery Proyek -->
+<div class="content-block scroll-reveal" style="margin-top: 4rem;">
+    <h3 style="text-align: center; font-size: 2rem; margin-bottom: 2rem;">
+        <i class="fas fa-images"></i> Galeri Proyek WeDo
+    </h3>
+    
+    <!-- WeDo 1.0 Section -->
+    <p style="text-align: center; color: #666; margin-bottom: 3rem; font-size: 1.5rem; font-weight: 600;">
+        WeDo 1.0
+    </p>
+
+    <div class="tools-grid">
+        <div class="tool-card">
+        <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/wedo/Helicopter.jpeg" alt="Large Helicopter" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+            <div class="tool-content">
+                <h4>Large Helicopter</h4>
+                <p>Helikopter dengan baling-baling berputar</p>
+            </div>
+        </div>
+
+        <div class="tool-card">
+        <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/wedo/Aligator.jfif" alt=" HungryAligator" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+            <div class="tool-content">
+                <h4>Hungry Aligator</h4>
+                <p>Aligator dengan mulut yang terbuka</p>
+            </div>
+        </div>
+        
+        <div class="tool-card">
+    <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+        <img src="../assets/images/wedo/windmill.jpeg" alt="windmill" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+    </div>
+    <div class="tool-content">
+        <h4>Windmill</h4>
+        <p>Kincir angin dengan baling-baling berputar</p>
+    </div>
+</div>
+    </div>
+
+    <!-- WeDo 2.0 Section -->
+    <p style="text-align: center; color: #666; margin: 4rem 0 3rem 0; font-size: 1.5rem; font-weight: 600;">
+        WeDo 2.0
+    </p>
+
+    <div class="tools-grid">
+        <div class="tool-card">
+        <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/wedo/Sportcar.jpeg" alt=" Sport car" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+            <div class="tool-content">
+                <h4>Sport car</h4>
+                <p>Dinosaurus robot dengan sensor gerak</p>
+            </div>
+        </div>
+
+        <div class="tool-card">
+        <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/wedo/Motorcyle-Wedo.jpeg" alt="Motor cyle" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+            <div class="tool-content">
+                <h4>Motor cycle</h4>
+                <p>Simulasi tornado dengan motor berputar cepat</p>
+            </div>
+        </div>
+
+        <div class="tool-card">
+        <div class="gallery-image" style="overflow: hidden; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
+                    <img src="../assets/images/wedo/snail.jfif" alt="Motor cyle" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+            <div class="tool-content">
+                <h4>Ferris Wheel</h4>
+                <p>Bianglala mini dengan mekanisme gear</p>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+<div class="footer-content">
+<div class="footer-section">
+    <h3><i class="fas fa-robot"></i> DC Robotic School</h3>
+    <p>Institusi pendidikan teknologi terdepan yang mengajarkan robotika dan coding dengan pendekatan inovatif dan menyenangkan.</p>
+    <div class="social-links">
+        <a href="https://www.instagram.com/dc_robotic_school" target="_blank" rel="noopener noreferrer" title="Follow us on Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://wa.me/628129743289?text=Halo%20DC%20Robotic%20School,%20saya%20tertarik%20untuk%20mengetahui%20lebih%20lanjut%20tentang%20program%20kursus%20robotika" target="_blank" rel="noopener noreferrer" title="Contact us on WhatsApp">
+            <i class="fas fa-whatsapp"></i>
+        </a>
+    </div>
+</div>
+
+<div class="footer-section">
+    <h3><i class="fas fa-graduation-cap"></i> Program Kami</h3>
+    <p><a href="mozaik.html">Mozaik</a></p>
+    <p><a href="wedo.html">WeDo</a></p>
+    <p><a href="basic-mechanic.html">Basic Mechanic</a></p>
+    <p><a href="robot.html">Robot</a></p>
+    <p><a href="arduino.html">Arduino</a></p>
+    <p><a href="scratch.html">Scratch</a></p>
+</div>
+
+<div class="footer-section">
+    <h3><i class="fas fa-info-circle"></i> Informasi</h3>
+    <p><a href="gallery.html">Gallery</a></p>
+    <p><a href="pricing.html">Daftar Harga</a></p>
+    <p><a href="kontak.html">Kontak & Lokasi</a></p>
+</div>
+
+<div class="footer-section">
+    <h3><i class="fas fa-map-marker-alt"></i> Kontak & Lokasi</h3>
+    <p><i class="fas fa-phone"></i> +62 812-9743-289</p>
+    <p><i class="fas fa-map-marker-alt"></i> Cikarang Utara, Bekasi</p>
+    <p><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</p>
+    <p><i class="fas fa-clock"></i> Senin - Sabtu, 08:00 - 17:00</p>
+    
+    <!-- Google Maps Embed -->
+    <div class="footer-map" style="position: relative;">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.875974703297!2d107.17713289999999!3d-6.280031699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6985f4e3298a69%3A0xa630106e896ad37e!2sDC%20Robotic%20School!5e0!3m2!1sid!2sid!4v1760963869856!5m2!1sid!2sid" 
+            width="100%" 
+            height="200" 
+            style="border:0; border-radius: 8px; margin-top: 1rem;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Lokasi DC Robotic School">
+        </iframe>
+        <a href="https://maps.app.goo.gl/djTmFpx8j2LE4FjD9" 
+           target="_blank" 
+           style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: block; cursor: pointer;">
+        </a>
+    </div>
+</div>
+</div>
+
+<div class="footer-bottom">
+<p>&copy; 2024 DC Robotic School. All rights reserved. | Designed with ❤️ for Future Innovators</p>
+</div>
+</footer>
+
+<script src="../assets/js/wedo.js"></script>
+</body>
+</html>
